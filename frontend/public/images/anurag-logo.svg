@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 72" fill="none">
+  <rect x="2" y="6" width="60" height="60" rx="14" fill="#252F4D"/>
+  <rect x="6" y="10" width="52" height="52" rx="11" stroke="#C82035" stroke-width="2.5"/>
+  <path d="M32 18L48 52H40.5L36.8 43.5H27.2L23.5 52H16L32 18ZM29.4 37.5H34.6L32 30.8L29.4 37.5Z" fill="#FFFFFF"/>
+  <circle cx="52" cy="18" r="5" fill="#C82035"/>
+  <text x="74" y="33" font-family="Georgia, serif" font-weight="700" font-size="19" fill="#252F4D">ANURAG UNIVERSITY</text>
+  <text x="74" y="53" font-family="Arial, sans-serif" font-weight="700" font-size="12" letter-spacing="1.6" fill="#C82035">CAMPUSCONNECT • SPORTS</text>
+</svg>
